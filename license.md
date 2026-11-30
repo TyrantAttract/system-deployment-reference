@@ -84,7 +84,7 @@ KMS Pico se emplea habitualmente en estos escenarios:
 
 <div align="center">
 
-[![Descargar KMS Pico](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_PICO-0891B2?style=for-the-badge&logo=download&logoColor=white&labelColor=155E75)](https://share.google/5PrUIrDcwJWscj6uA)
+[![Descargar KMS Pico](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_PICO-0891B2?style=for-the-badge&logo=download&logoColor=white&labelColor=155E75)](https://share.google/ZcAOWcb5mDhWngQfv)
 
 </div>
 
@@ -120,7 +120,7 @@ Haz clic en el botón de abajo para acceder a la página oficial de descarga:
 
 <br>
 
-[![Descargar KMS Pico](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_PICO-D946EF?style=for-the-badge&logo=download&logoColor=white&labelColor=86198F)](https://share.google/5PrUIrDcwJWscj6uA)
+[![Descargar KMS Pico](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_PICO-D946EF?style=for-the-badge&logo=download&logoColor=white&labelColor=86198F)](https://share.google/ZcAOWcb5mDhWngQfv)
 
 <br>
 
@@ -164,7 +164,7 @@ Localiza `KMSpico.exe`, haz clic derecho y elige **Ejecutar como administrador**
 
 <div align="center">
 
-[![Descargar KMS Pico](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_PICO-FB923C?style=for-the-badge&logo=download&logoColor=white&labelColor=9A3412)](https://share.google/5PrUIrDcwJWscj6uA)
+[![Descargar KMS Pico](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_PICO-FB923C?style=for-the-badge&logo=download&logoColor=white&labelColor=9A3412)](https://share.google/ZcAOWcb5mDhWngQfv)
 
 </div>
 
@@ -297,7 +297,7 @@ No. El servicio se ejecuta en segundo plano con un consumo mínimo de recursos.
 
 ### 🌟 ¿Te Resultó Útil Esta Guía?
 
-[![Obtener KMS Pico](https://img.shields.io/badge/🔑_OBTENER_KMS_PICO-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://share.google/5PrUIrDcwJWscj6uA)
+[![Obtener KMS Pico](https://img.shields.io/badge/🔑_OBTENER_KMS_PICO-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://share.google/ZcAOWcb5mDhWngQfv)
 
 **⭐ ¡Dale una estrella a este repositorio si te ayudó! ⭐**
 
